@@ -1,0 +1,6 @@
+{
+  "name": "Schizophrenia Support",
+  "description": "An empathetic companion app for schizophrenia support, featuring medication reminders, symptom tracking, interactive grounding exercises, caregiver contacts, and psychoeducation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
